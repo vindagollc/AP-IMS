@@ -1,0 +1,50 @@
+{
+  "units": [
+    {
+      "name": "ESI Government Hospital",
+      "type": "hospital",
+      "status": "open",
+      "location": {
+        "address": "Sector 8, Dwarka, New Delhi, India",
+        "latitude": 28.5915,
+        "longitude": 77.0339
+      },
+      "consultation": "Available",
+      "emergency_services": [
+        "Ambulance",
+        "Trauma Care",
+        "ICU",
+        "24/7 Emergency Room",
+        "Specialized Cardiac Care"
+      ],
+      "contact": {
+        "phone": "+91-11-25074301",
+        "email": "info@esigovt.com"
+      },
+      "specialties": [
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "General Surgery"
+      ]
+    },
+    {
+      "name": "Primary Care Medical Center",
+      "type": "primary_care",
+      "status": "closed",
+      "location": {
+        "address": "123 Health St, Wellness City, Country",
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "consultation": "Available",
+      "emergency_services": null,
+      "contact": {
+        "phone": "+91-11-25074301",
+        "email": "info@esigovt.com"
+      },
+      "specialties": ["Family Medicine", "Pediatrics", "Geriatrics"]
+    }
+  ]
+}
